@@ -26,8 +26,7 @@ int main()
         {
             cout << "TRY AGAIN! Function CANNOT be 0" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         double n = (max_x - x) / i_x;
         double rounded_n = round(n);
@@ -35,15 +34,13 @@ int main()
         {
             cout << "TRY AGAIN! Finish must be reachable with a positive number of steps" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         if (fabs(n - rounded_n) > 1e-6)
         {
             cout << "TRY AGAIN! With these values, x + n * function x will NOT reach finish x exactly" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         cout << "startline y : ";
         cin >> y;
@@ -73,8 +70,7 @@ int main()
         {
             cout << "TRY AGAIN! Function CANNOT be 0" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         double n = (max_y - y) / i_y;
         double rounded_n = round(n);
@@ -82,15 +78,13 @@ int main()
         {
             cout << "TRY AGAIN! Finish must be reachable with a positive number of steps" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         if (fabs(n - rounded_n) > 1e-6)
         {
             cout << "TRY AGAIN! With these values, y + n * function y will NOT reach finish y exactly" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         cout << "startline z : ";
         cin >> z;
@@ -120,8 +114,7 @@ int main()
         {
             cout << "TRY AGAIN! Function CANNOT be 0" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         double n = (max_z - z) / i_z;
         double rounded_n = round(n);
@@ -129,23 +122,20 @@ int main()
         {
             cout << "TRY AGAIN! Finish must be reachable with a positive number of steps" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
         if (fabs(n - rounded_n) > 1e-6)
         {
             cout << "TRY AGAIN! With these values, z + n * function z will NOT reach finish z exactly" << endl;
             system("PAUSE");
-            theEnd();
-            return 0;
+            return main();
         }
     }
     else
     {
         cout << "TRY AGAIN!" << endl;
         system("PAUSE");
-        theEnd();
-        return 0;
+        return main();
     }
     result_x = x + (i_x);
     result_y = y + (i_y);
@@ -318,4 +308,5 @@ int main()
     cout << "G80\nM5\nM9\nM2\n";
     system("PAUSE");
     theEnd();
+
 }
